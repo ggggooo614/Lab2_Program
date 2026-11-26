@@ -7,8 +7,8 @@ class Buzzwole extends Pokemon {
         setType(Type.BUG, Type.FIGHTING);
         setStats(107, 139, 139, 53, 53, 79);
         addMove(new Ice_Punch());
-        addMove(new Rest());
-        addMove(new Amnesia());
+        addMove(new Roost());
+        addMove(new Rock_Tomb());
         addMove(new Comet_Punch());
     }
 }
