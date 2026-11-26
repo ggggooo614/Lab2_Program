@@ -3,7 +3,7 @@ import ru.ifmo.se.pokemon.*;
 public final class Fury_Swipes extends PhysicalMove {
 
     public Fury_Swipes() {
-        super(Type.GHOST, 18, 0.8);
+        super(Type.NORMAL, 18, 0.8);
     }
 
     private int remaining = 0;
