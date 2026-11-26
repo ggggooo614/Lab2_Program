@@ -3,7 +3,7 @@ import ru.ifmo.se.pokemon.*;
 
 public final class Rock_Tomb extends PhysicalMove{
     public Rock_Tomb() {
-        super(Type.ROCK, 60, 95);
+        super(Type.ROCK, 60, 0.95);
     }
 
     @Override
