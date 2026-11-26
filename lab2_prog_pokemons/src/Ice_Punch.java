@@ -6,7 +6,7 @@ public final class Ice_Punch extends PhysicalMove{
     }
     @Override
     protected void applyOppEffects(Pokemon p){
-    if (!p.hasType(Type.ICE));
+    if (!p.hasType(Type.ICE))
         p.setCondition(new Effect().chance(1.0).condition(Status.FREEZE).attack(0));
         }
 
