@@ -3,7 +3,7 @@ import ru.ifmo.se.pokemon.*;
 public final class Comet_Punch extends PhysicalMove {
 
     public Comet_Punch() {
-        super(Type.GHOST, 18, 0.8);
+        super(Type.GHOST, 18, 0.85);
     }
 
     private int remaining = 0;
